@@ -18,6 +18,7 @@
 📚 Actualmente estoy profundizando en el ecosistema de **React** y mejorando mis conocimientos en arquitectura y desarrollo escalable.
 
 🚀 Me interesa especialmente:
+
 - ⚡ Performance web
 - 🎨 UX/UI
 - 🧱 Clean Architecture
@@ -46,7 +47,7 @@
 ## 🚀 Frontend
 
 <p align="center">
-  
+
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
@@ -80,7 +81,7 @@
 
 <p align="center">
 
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 </p>
