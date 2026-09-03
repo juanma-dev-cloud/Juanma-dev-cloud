@@ -10,8 +10,6 @@
 
 ## 👨🏻‍💻 Sobre mí
 
-<img align="right" alt="Coding" width="300" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWx4a3M4YmUxYTRremV6enluNmNtcjRzMXFmYmx3cjZkYjk5MzVsZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Sm9AfJRiZofjlrkAAl/giphy.gif">
-
 🎯 Soy **Front-End Developer** especializado en el desarrollo de interfaces modernas y optimizadas.
 
 📚 Actualmente estoy profundizando en el ecosistema de **React** y mejorando mis conocimientos en arquitectura y desarrollo escalable.
